@@ -1,2 +1,2 @@
 # ACe
-this is for practice 
+This is a demo for git and GitHub class.
